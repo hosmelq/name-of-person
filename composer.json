@@ -19,9 +19,9 @@
             "email": "hosmelq@gmail.com"
         }
     ],
-    "homepage": "https://hosmelq.com/docs/name-of-person",
+    "homepage": "https://hosmelq.com/docs/name-of-person/v1/introduction/",
     "support": {
-        "docs": "https://hosmelq.com/docs/name-of-person"
+        "docs": "https://hosmelq.com/docs/name-of-person/v1/introduction/"
     },
     "require": {
         "php": "^8.4",

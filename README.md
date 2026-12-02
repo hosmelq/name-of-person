@@ -7,7 +7,7 @@ initials, mention handles, and possessives, and casts them on Eloquent models.
 composer require hosmelq/name-of-person
 ```
 
-Read the [full documentation](https://hosmelq.com/docs/name-of-person).
+Read the [full documentation](https://hosmelq.com/docs/name-of-person/v1/introduction/).
 
 ## Development
 
